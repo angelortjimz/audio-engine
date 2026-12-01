@@ -3,6 +3,12 @@
 All notable changes to this project are documented here. This project follows
 [Conventional Commits](https://www.conventionalcommits.org/).
 
+## [0.1.1] - 2026-12-01
+
+### Added
+
+- `AudioEngine.readTimeDomain(bytes)` for byte-domain waveform/RMS reads.
+
 ## [0.1.0] - 2026-12-01
 
 ### Added

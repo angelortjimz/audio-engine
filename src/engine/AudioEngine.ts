@@ -432,6 +432,15 @@ export class AudioEngine {
     this.analyser.getByteFrequencyData(target)
   }
 
+  readTimeDomain(target: Uint8Array<ArrayBuffer>): void {
+    if (!this.analyser) {
+      target.fill(128)
+      return
+    }
+
+    this.analyser.getByteTimeDomainData(target)
+  }
+
   readStereoTimeDomain(left: Float32Array<ArrayBuffer>, right: Float32Array<ArrayBuffer>): void {
     left.fill(0)
     right.fill(0)

@@ -377,6 +377,13 @@ var AudioEngine = class {
     }
     this.analyser.getByteFrequencyData(target);
   }
+  readTimeDomain(target) {
+    if (!this.analyser) {
+      target.fill(128);
+      return;
+    }
+    this.analyser.getByteTimeDomainData(target);
+  }
   readStereoTimeDomain(left, right) {
     left.fill(0);
     right.fill(0);

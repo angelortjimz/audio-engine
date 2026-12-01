@@ -75,7 +75,7 @@ from the speakers, which is essential for live inputs to avoid feedback.
 | --- | --- |
 | Source | `loadFile(input)`, `setLiveInput(stream)`, `clearSource()`, `sourceKind` |
 | Transport | `play()`, `pause()`, `toggle()`, `seek(s)`, `setVolume(v)`, `getVolume()`, `setMonitor(b)`, `getCurrentTime()`, `getDuration()`, `isPlaying()` |
-| Analysis | `readSpectrum(fft)`, `readStereoTimeDomain(left, right)`, `getAnalysisFrameSize()`, `getAnalysisRevision()`, `getSampleRate()`, `getFftSize()`, `getFrequencyBinCount()`, `getSpectrumSettings()` |
+| Analysis | `readSpectrum(fft)`, `readTimeDomain(bytes)`, `readStereoTimeDomain(left, right)`, `getAnalysisFrameSize()`, `getAnalysisRevision()`, `getSampleRate()`, `getFftSize()`, `getFrequencyBinCount()`, `getSpectrumSettings()` |
 | Taps | `createRecordingTap()` |
 | Lifecycle | `subscribe(listener)`, `getState()`, `dispose()` |
 

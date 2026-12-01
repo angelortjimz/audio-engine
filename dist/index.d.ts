@@ -139,6 +139,7 @@ declare class AudioEngine {
     getDuration(): number;
     isPlaying(): boolean;
     readSpectrum(target: Uint8Array<ArrayBuffer>): void;
+    readTimeDomain(target: Uint8Array<ArrayBuffer>): void;
     readStereoTimeDomain(left: Float32Array<ArrayBuffer>, right: Float32Array<ArrayBuffer>): void;
     getAnalysisFrameSize(): number;
     getAnalysisRevision(): number;
